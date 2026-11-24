@@ -1,16 +1,21 @@
 [project]
 name = "benasque-heat-daylength"
 version = "0.1.0"
-description = "Add your description here"
+description = "Heat loop and daylength analysis"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "cdsapi>=0.7.7",
     "dask>=2026.8.0",
+    "icechunk>=2.3.1",
     "jupyter>=1.1.1",
     "matplotlib>=3.11.2",
     "netcdf4>=1.7.4",
+    "numpy>=2.5.3",
     "pandas>=3.0.6",
+    "s3fs>=2026.9.0",
     "xarray>=2026.7.0",
+    "zarr>=3.4.2",
 ]
 
 [project.scripts]
